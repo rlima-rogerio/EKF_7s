@@ -2,7 +2,7 @@
 	#define APPLICATION_CONTROL_VARIABLES_H
 
 #include "DSP2833x_Device.h"
-#include "Tradutor_NMEA.h"
+#include "nmea_translator.h"
 
 #define ___SPI_8BITS 
 //#define ___SPI_16BITS

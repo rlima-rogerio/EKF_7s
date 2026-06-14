@@ -1,6 +1,6 @@
 //############################################################################
 //
-// File:   		EKF_Funcs.h
+// File:   		ekf.h
 // Version:		0.1
 //
 // Description:	Preprocessor definitions and function declarations for EKF 
@@ -11,8 +11,10 @@
 // Release Date: July 2012
 //############################################################################
 
-#include "DSP_I2C.h"
-#include "Tradutor_NMEA.h"
+#ifndef EKF_H
+#define EKF_H
+
+#include "ekf_types.h"
 
 // Function declarations
 
@@ -100,14 +102,6 @@ extern void EKF_Estimate_States( AHRS_state_data* states );
 extern void ConvertRawSensorData( AHRS_state_data* estimated_states, RawSensorData* sensor_data );
 
 /*
- * Copies platform sensor packets into the EKF raw sensor structure.
- * Inputs: i2c_array has IMU/magnetometer readings; gps_dat has translated GPS fields.
- * Outputs: sensor_data receives the merged raw sensor packet.
- * Return: none.
- */
-extern void FillSensorDataStruct( I2C_RawSensorData* i2c_array, struct gps_data_translated* gps_dat, RawSensorData* sensor_data  );
-
-/*
  * Converts quaternion attitude to Euler angles in degrees.
  * Inputs: estimated_states has current quaternion estimate.
  * Outputs: estimated_states receives phi, theta and psi.
@@ -116,10 +110,11 @@ extern void FillSensorDataStruct( I2C_RawSensorData* i2c_array, struct gps_data_
 extern void compute_euler_angles( AHRS_state_data* estimated_states );
 
 /*
- * Packs EKF output into the legacy SCI transmit buffer.
- * Inputs: states has estimated attitude and gyro bias; g_sciTxBuf is the destination buffer.
- * Outputs: g_sciTxBuf receives the encoded telemetry frame.
- * Return: none.
+ * Compatibility note:
+ * Platform-specific glue such as I2C/GPS packet merging and SCI packing is
+ * declared in platform_sensor_adapter.h so this EKF interface can be reused
+ * by host tools without including F28335 peripheral headers.
  */
-extern void Fill_SCI_Array( AHRS_state_data* states, unsigned char* g_sciTxBuf );
+
+#endif
 

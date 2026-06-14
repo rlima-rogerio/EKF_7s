@@ -2,7 +2,7 @@
 #include "DSP2833x_Device.h"
 #include "Application_Control_Variables.h"
 #include "Gumstix.h"
-#include "Tradutor_NMEA.h"
+#include "nmea_translator.h"
 
 unsigned char I2CRead_flag;
 char gtx_msg_ind_in = 0;		// Variable to index Gumstix_Message_in

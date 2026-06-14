@@ -2,8 +2,8 @@
 	#define GUMSTIX_H
 
 #include "DSP_I2C.h"
-#include "EKF_Types.h"
-#include "Tradutor_NMEA.h"
+#include "ekf_types.h"
+#include "nmea_translator.h"
 
 // Gumstix variables
 extern char gtx_msg_ind_in;			// Variable to index Gumstix_Message_in

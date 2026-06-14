@@ -1,6 +1,6 @@
 //############################################################################
 //
-// File:   		EKF_Types.h
+// File:   		ekf_types.h
 // Version:		0.1
 //
 // Description:	Structure and variable definitions.
@@ -10,9 +10,9 @@
 // Release Date: July 2012
 //############################################################################
 
-#include "EKF_Quat.h"
-#include "EKF_Matrix.h"
-//#include "EKF_Funcs.h"
+#include "ekf_quat.h"
+#include "ekf_matrix.h"
+//#include "ekf.h"
 
 
 #ifndef _EKF_TYPES__

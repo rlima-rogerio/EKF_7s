@@ -4,7 +4,7 @@
 //
 //###########################################################################
 //
-// FILE:	main.c
+// FILE:	app_main.c
 // 
 // TITLE:	Main function where contain all the functions used to configure
 // 			the peripherals.
@@ -23,10 +23,11 @@
 #include "DSP2833x_GlobalPrototypes.h"
 #include "GPS.h"
 #include "ISR.h"
-#include "EKF_Types.h"
-#include "EKF_Quat.h"
-#include "EKF_Matrix.h"
-#include "EKF_Funcs.h"
+#include "ekf_types.h"
+#include "ekf.h"
+#include "ekf_quat.h"
+#include "ekf_matrix.h"
+#include "platform_sensor_adapter.h"
 #include "DSP_I2C.h"
 #include "Gumstix.h"
 #include <string.h>

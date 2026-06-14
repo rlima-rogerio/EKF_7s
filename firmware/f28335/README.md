@@ -4,11 +4,12 @@ Esta pasta guarda o firmware legado do DSP TI F28335.
 
 ## Conteudo
 
-- `source/`: codigo C da aplicacao, drivers, ISR e EKF.
+- `source/`: codigo C da aplicacao, drivers, ISR e EKF. A entrada da aplicacao fica em `app_main.c`.
 - `include/`: headers da aplicacao, headers TI DSP2833x e tipos do EKF.
 - `lib/`: bibliotecas usadas pelo projeto antigo.
 - `ccs/`: arquivos do projeto Code Composer Studio antigo, logs e informacoes de link.
 - `28335_RAM_lnk.cmd`: script de linker RAM do projeto original.
+- `ccs_12_8/`: guia de migracao/importacao para Code Composer Studio 12.8.1.
 
 ## Observacoes
 

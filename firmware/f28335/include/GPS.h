@@ -1,7 +1,7 @@
 #ifndef GPS_H
 	#define GPS_H
 
-#include "Tradutor_NMEA.h"
+#include "nmea_translator.h"
 
 int Process_GPS(struct gps_data_translated* gps_dat);
 void Init_GPS();

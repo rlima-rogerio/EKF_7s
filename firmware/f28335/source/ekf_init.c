@@ -1,6 +1,6 @@
 //############################################################################
 //
-// File:   		EKF_Init.c
+// File:   		ekf_init.c
 // Version:		0.1
 //
 // Description:	Function implementations of EKF.
@@ -10,9 +10,9 @@
 // Release Date: July 2012
 //############################################################################
 
-#include "DSP_I2C.h"
-#include "EKF_Types.h"
-#include "EKF_Funcs.h"
+#include "ekf_types.h"
+#include "ekf.h"
+#include "platform_sensor_adapter.h"
 #include <math.h>
 
 // Declarar estas variáveis no programa "main()"

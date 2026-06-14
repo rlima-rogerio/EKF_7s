@@ -1,6 +1,6 @@
 //############################################################################
 //
-// File:   		EKF_Predict.c
+// File:   		ekf_predict.c
 // Version:		0.1
 //
 // Description:	Implementation of matrices operation functions.
@@ -12,7 +12,7 @@
 
 
 #include <math.h>
-#include "EKF_Matrix.h"
+#include "ekf_matrix.h"
 #include "Application_IO_Functions.h"
 
 /*******************************************************************************

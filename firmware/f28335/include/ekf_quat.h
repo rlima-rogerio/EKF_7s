@@ -1,6 +1,6 @@
 //############################################################################
 //
-// File:   		EKF_Quat.h
+// File:   		ekf_quat.h
 // Version:		0.1
 //
 // Description:	Preprocessor definitions and function declarations for quater- 

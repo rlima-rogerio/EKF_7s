@@ -1,6 +1,6 @@
 //############################################################################
 //
-// File:   		EKF_Predict.c
+// File:   		ekf_predict.c
 // Version:		0.1
 //
 // Description:	Implementation of quaternions operation functions.
@@ -11,7 +11,7 @@
 //############################################################################
 
 #include <math.h>
-#include "EKF_Quat.h"
+#include "ekf_quat.h"
 
 /*******************************************************************************
 * Function Name  : quat_mult( quat* src1, quat* src2, quat* dest )

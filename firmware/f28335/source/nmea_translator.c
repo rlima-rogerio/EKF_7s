@@ -1,4 +1,4 @@
-#include "Tradutor_NMEA.h"
+#include "nmea_translator.h"
 
 // For each kind of messanges use property translate rules
 void translate_msg (char* line, struct gps_data_translated* gps_data)

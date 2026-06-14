@@ -11,7 +11,7 @@ Use `snake_case` for variables and functions in new host/test/support code:
 
 ## Legacy firmware
 
-The F28335 firmware still contains the original naming mix (`CamelCase`, `PascalCase`, abbreviations and Portuguese names). Avoid broad renames there until automated tests cover the behavior, because the CCS project and interrupt/linker integration are fragile.
+The F28335 firmware still contains some original naming mix (`CamelCase`, `PascalCase`, abbreviations and Portuguese names). The EKF/NMEA files have been renamed to `snake_case`; keep future new files in that style. Avoid broad driver renames until automated tests cover the behavior, because the CCS project and interrupt/linker integration are fragile.
 
 When touching a legacy function, prefer:
 

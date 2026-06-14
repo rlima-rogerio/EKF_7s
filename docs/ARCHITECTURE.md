@@ -2,7 +2,7 @@
 
 ## Funcionamento geral do firmware legado
 
-O `main()` em `firmware/f28335/source/main.c` inicializa clock, watchdog, GPIO, PIE, timers, SCI, SPI, I2C e interrupcoes do F28335. Depois inicializa sensores I2C, cria o estado do EKF e entra em `Escalonador()`, um loop infinito cooperativo.
+O `main()` em `firmware/f28335/source/app_main.c` inicializa clock, watchdog, GPIO, PIE, timers, SCI, SPI, I2C e interrupcoes do F28335. Depois inicializa sensores I2C, cria o estado do EKF e entra em `Escalonador()`, um loop infinito cooperativo.
 
 No loop principal:
 
@@ -23,7 +23,7 @@ A predicao usa as velocidades angulares medidas e os bias estimados para propaga
 
 ## Problemas criticos encontrados neste primeiro passe
 
-- `main.c` chamava `EKF_Estimate_States()` e em seguida chamava novamente `Prediction()` e `Correction()`, duplicando o passo do filtro a cada ciclo.
+- `app_main.c` chamava `EKF_Estimate_States()` e em seguida chamava novamente `Prediction()` e `Correction()`, duplicando o passo do filtro a cada ciclo.
 - `ConvertRawSensorData()` calculava `V_dot` com `W - V_ant` e `W_dot` com `V - W_ant`, trocando eixos nas derivadas usadas na correcao por acelerometro.
 - `Correction()` declarava `U_dot`, `V_dot` e `W_dot`, mas o trecho que os carregava do estado estava dentro de comentario; isso podia usar lixo de pilha no calculo de gravidade.
 - A atualizacao dos bias substituia o bias pelo incremento de Kalman, em vez de somar o incremento ao estado.
@@ -40,4 +40,13 @@ O firmware deve ser separado em camadas:
 - `host_io`: leitura/escrita CSV, replay de logs e testes automatizados.
 - `matlab`: geracao de cenarios, ground truth, ruido, bias e comparacao grafica.
 
-O proximo passo tecnico e mover gradualmente as dependencias de `DSP_I2C.h` e `Tradutor_NMEA.h` para fora de `EKF_Funcs.h`, porque hoje um arquivo de EKF inclui cabecalhos de plataforma/sensor e dificulta compilacao em host.
+As dependencias de plataforma `DSP_I2C.h` e `nmea_translator.h` foram movidas para `platform_sensor_adapter.h`. O header `ekf.h` agora declara apenas a API do filtro e pode ser usado por codigo de host sem puxar perifericos do F28335.
+
+## MATLAB
+
+A pasta `matlab/` contem duas partes:
+
+- `generate_synthetic_sensors.m`: gera IMU, magnetometro, GPS e ground truth.
+- `ekf7_*.m` e `run_ekf7_csv.m`: implementam o EKF de sete estados corrigido para replay de CSV.
+
+O estado MATLAB segue a mesma estrutura conceitual do firmware: quaternion `[q0 q1 q2 q3]` e bias dos giroscopios `[bp bq br]`. A implementacao usa Jacobianos numericos para reduzir o risco de erro algebraico durante a validacao inicial, mantendo o modelo de predicao/correcao do firmware.

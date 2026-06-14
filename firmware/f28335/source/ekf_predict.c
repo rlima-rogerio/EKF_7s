@@ -1,6 +1,6 @@
 //############################################################################
 //
-// File:   		EKF_Predict.c
+// File:   		ekf_predict.c
 // Version:		0.1
 //
 // Description:	Implementation of EKF prediction functions.
@@ -10,8 +10,8 @@
 // Release Date: July 2012
 //############################################################################
 
-#include "EKF_Types.h"
-#include "EKF_Funcs.h"
+#include "ekf_types.h"
+#include "ekf.h"
 #include <math.h>
 
 // EKF prediction step

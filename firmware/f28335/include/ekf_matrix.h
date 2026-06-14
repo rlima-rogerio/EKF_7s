@@ -1,6 +1,6 @@
 //############################################################################
 //
-// File:   		EKF_Matrix.h
+// File:   		ekf_matrix.h
 // Version:		0.1
 //
 // Description:	Preprocessor definitions and function declarations for matrix 

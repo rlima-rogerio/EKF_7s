@@ -1,6 +1,6 @@
-// Tradutor_NMEA.cpp : main project file.
+// nmea_translator.c : main project file.
 #include "GPS.h"
-#include "Tradutor_NMEA.h"
+#include "nmea_translator.h"
 
 //char GpsMessageReady = 0;
 char gps_in[200];// = {"$GPGGA,184450.000,1954.3925,S,440437.10,W,2,5,1.03,902,M,55.2,M,,*76"};		// messenge received from GPS
