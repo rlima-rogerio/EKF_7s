@@ -1,0 +1,70 @@
+; Code Composer Project File, Version 2.0 (do not modify or remove this line)
+
+[Project Settings]
+ProjectDir="C:\CCStudio_v3.3\MyProjects\Plataforma_VANT_v4_mEKF_7s\"
+ProjectType=Executable
+CPUFamily=TMS320C28XX
+Tool="Compiler"
+Tool="CustomBuilder"
+Tool="DspBiosBuilder"
+Tool="Linker"
+Config="Debug"
+Config="Release"
+
+[Source Files]
+Source="..\..\C2000\cgtools\lib\rts2800_fpu32.lib"
+Source="include\DSP2833x_common\source\DSP2833x_ADC_cal.asm"
+Source="include\DSP2833x_common\source\DSP2833x_CodeStartBranch.asm"
+Source="include\DSP2833x_common\source\DSP2833x_CpuTimers.c"
+Source="include\DSP2833x_common\source\DSP2833x_DefaultIsr.c"
+Source="include\DSP2833x_common\source\DSP2833x_PieCtrl.c"
+Source="include\DSP2833x_common\source\DSP2833x_PieVect.c"
+Source="include\DSP2833x_common\source\DSP2833x_SysCtrl.c"
+Source="include\DSP2833x_common\source\DSP2833x_usDelay.asm"
+Source="include\DSP2833x_headers\source\DSP2833x_GlobalVariableDefs.c"
+Source="source\Application_Control_Variables.c"
+Source="source\Application_Hardware_&_System_Initialization.c"
+Source="source\Application_IO_Functions.c"
+Source="source\DSP_ADXL345.c"
+Source="source\DSP_BMP085.c"
+Source="source\DSP_HMC5883.c"
+Source="source\DSP_HSC.c"
+Source="source\DSP_I2C.c"
+Source="source\DSP_ITG3200.c"
+Source="source\EKF_Init.c"
+Source="source\EKF_Matrix.c"
+Source="source\EKF_Predict.c"
+Source="source\EKF_Quat.c"
+Source="source\EKF_Update.c"
+Source="source\GPS.c"
+Source="source\Gumstix.c"
+Source="source\ISR.c"
+Source="source\main.c"
+Source="source\Tradutor_NMEA.c"
+Source="include\DSP2833x_common\cmd\28335_RAM_lnk.cmd"
+Source="include\DSP2833x_headers\cmd\DSP2833x_Headers_nonBIOS.cmd"
+
+["Compiler" Settings: "Debug"]
+Options=-g -pdr -pdv -pdse225 -pdse515 -pden -pds238 -fr"$(Proj_dir)\Debug" -i"$(Proj_dir)\include" -i"$(Proj_dir)\\include\DSP2833x_common\include" -i"$(Proj_dir)\\include\DSP2833x_headers\include" -d"_DEBUG" -d"LARGE_MODEL" -ml -v28 --float_support=fpu32
+
+["Compiler" Settings: "Release"]
+Options=-pdsw225 -o3 -fr"$(Proj_dir)\Release" -d"LARGE_MODEL" -ml -v28
+
+["Linker" Settings: "Debug"]
+Options=-c -heap1000 -m".\Debug\VANT.map" -o".\Debug\VANT.out" -stack1000 -w -x -i"$(Proj_dir)\lib" -l"EKF_lib.lib"
+
+["Linker" Settings: "Release"]
+Options=-c -m".\Release\Lab9.map" -o".\Release\Lab9.out" -w -x
+
+["include\DSP2833x_common\cmd\28335_RAM_lnk.cmd" Settings: "Debug"]
+LinkOrder=1
+
+["include\DSP2833x_common\cmd\28335_RAM_lnk.cmd" Settings: "Release"]
+LinkOrder=1
+
+["include\DSP2833x_headers\cmd\DSP2833x_Headers_nonBIOS.cmd" Settings: "Debug"]
+LinkOrder=1
+
+["include\DSP2833x_headers\cmd\DSP2833x_Headers_nonBIOS.cmd" Settings: "Release"]
+LinkOrder=1
+

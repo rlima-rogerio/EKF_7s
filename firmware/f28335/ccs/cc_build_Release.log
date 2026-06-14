@@ -1,0 +1,106 @@
+-----------------------------  Lab9.pjt - Release  -----------------------------
+[Aplication_Control_Variables.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "Aplication_Control_Variables.c"
+
+[Aplication_Hardware_&_System_Inicialization.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "Aplication_Hardware_&_System_Inicialization.c"
+"Aplication_Hardware_&_System_Inicialization.h", line 4: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "Aplication_Hardware_&_System_Inicialization.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[Aplication_IO_Functions.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "Aplication_IO_Functions.c"
+"Aplication_IO_Functions.c", line 2: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "Aplication_IO_Functions.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[DSP2833x_ADC_cal.asm] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_ADC_cal.asm"
+
+[DSP2833x_CodeStartBranch.asm] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_CodeStartBranch.asm"
+
+[DSP2833x_CpuTimers.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_CpuTimers.c"
+"DSP2833x_CpuTimers.c", line 20: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "DSP2833x_CpuTimers.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[DSP2833x_DefaultIsr.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_DefaultIsr.c"
+"DSP2833x_DefaultIsr.c", line 24: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "DSP2833x_DefaultIsr.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[DSP2833x_PieCtrl.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_PieCtrl.c"
+"DSP2833x_PieCtrl.c", line 14: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "DSP2833x_PieCtrl.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[DSP2833x_PieVect.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_PieVect.c"
+"DSP2833x_PieVect.c", line 14: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "DSP2833x_PieVect.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[DSP2833x_SysCtrl.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_SysCtrl.c"
+"DSP2833x_SysCtrl.c", line 19: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "DSP2833x_SysCtrl.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[DSP2833x_usDelay.asm] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_usDelay.asm"
+
+[DSP2833x_GlobalVariableDefs.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"H:/TMS Projetos/GPS SANAV FV-M8/Release.lkf" "DSP2833x_GlobalVariableDefs.c"
+"DSP2833x_GlobalVariableDefs.c", line 14: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "DSP2833x_GlobalVariableDefs.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[GPS.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "GPS.c"
+
+[ISR.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "ISR.c"
+"ISR.c", line 2: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "ISR.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[Lab9_1.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "Lab9_1.c"
+"Lab9_1.c", line 21: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "Lab9_1.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[Lab9_2.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "Lab9_2.c"
+"Lab9_2.c", line 21: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "Lab9_2.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[Lab9_3.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "Lab9_3.c"
+"Lab9_3.c", line 22: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "Lab9_3.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[main.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "main.c"
+"Aplication_Hardware_&_System_Inicialization.h", line 4: fatal error: could not open source file "DSP2833x_Device.h"
+1 fatal error detected in the compilation of "main.c".
+Compilation terminated.
+
+>> Compilation failure
+
+[Tradutor_NMEA.c] "D:\Arquivo e Programas\CCStudio_v3.3\C2000\cgtools\bin\cl2000" -pdsw225 -o3 -fr"H:/TMS Projetos/GPS SANAV FV-M8/Release" -d"LARGE_MODEL" -ml -v28 -@"Release.lkf" "Tradutor_NMEA.c"
+
+Build Complete,
+  13 Errors, 0 Warnings, 0 Remarks.
